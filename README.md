@@ -8,9 +8,9 @@ Built with GPT-6.3 Astra in Codex Persistent Mode. A pre-release estimate across
 
 [![Press It All — hydraulic press and soda can](orbit/src/game/cover.jpg)](https://pressitall.pages.dev/)
 
-[![A hot steel billet, glass marbles and toy bricks under the press](docs/press-preview.gif)](https://github.com/saturndec/press-it-all/releases/download/v1.0.0/hydraulic.mp4)
 
-**[Download the full demo with sound](https://github.com/saturndec/press-it-all/releases/download/v1.0.0/hydraulic.mp4)** · 28.8 seconds · MP4 · 1080 × 1080 at 60 fps
+https://github.com/user-attachments/assets/d3edbf70-22d8-4063-9ab7-de0227696082
+
 
 ## How it works
 
