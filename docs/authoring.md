@@ -46,7 +46,7 @@ Each scene packet starts with a little-endian 32-bit JSON byte length, then UTF-
 
 ## Native code and other materials
 
-The browser uses eight checked-in WASM modules. To rebuild them with Zig 0.14.1, run `npm run wasm`. Set `ZIG` to the compiler path if necessary. The separate thermal kernel for forge authoring can be rebuilt with `sh orbit/geometry/make.sh steel-hot`.
+The player bundles eight WebAssembly modules. Rebuild them with Zig 0.14.1 using `npm run wasm`. Set `ZIG` to the compiler path if necessary. A ninth module handles heat transfer in the forge. To rebuild it, run `sh orbit/geometry/make.sh steel-hot`. Both forge archives embed this module, so changes take effect when those scenes are repacked. See the [engine guide](../ENGINE.md) for the module list.
 
 The [material jobs](../orbit/tools), [C++ models](../solver) and [audio models](../orbit/acoustics) are optional. Several jobs use Clang, Apple Accelerate, additional Python packages or precomputed contacts. The coin requirements only cover this walkthrough. There is no single command to regenerate every original bake from scratch. The verified data in the release supports all setups without running these jobs.
 
